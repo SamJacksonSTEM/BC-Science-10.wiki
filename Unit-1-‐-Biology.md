@@ -3,12 +3,12 @@ How is DNA the foundation of unity and diversity of living things?
 
 ## Topic 1.1 - DNA
 
-	The variation in living things we see around us is due to variation in DNA.
-	DNA is made of many nucleotides linked together in a specific order.
-	DNA exists in chromosomes, which contain thousands of genes.
-	Genes carry and transmit genetic information.
-	The structure of DNA is important to passing on genetic information.
-	The different genetic make-up of organisms is reflected in the diversity of living things.
+* The variation in living things we see around us is due to variation in DNA.
+* DNA is made of many nucleotides linked together in a specific order.
+* DNA exists in chromosomes, which contain thousands of genes.
+* Genes carry and transmit genetic information.
+* The structure of DNA is important to passing on genetic information.
+* The different genetic make-up of organisms is reflected in the diversity of living things.
 
 
 ## Topic 1.2 - Heredity
