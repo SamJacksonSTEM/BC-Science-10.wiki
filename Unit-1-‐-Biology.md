@@ -10,6 +10,7 @@ How is DNA the foundation of unity and diversity of living things?
 * The structure of DNA is important to passing on genetic information.
 * The different genetic make-up of organisms is reflected in the diversity of living things.
 
+PowerPoint: https://docs.google.com/presentation/d/14hboGJ947dCFahsBIUpkjKl0rf-BsQL7u2Qnz6vEwmA/edit?usp=sharing
 
 ### 1.1 Study Guide
 * Describe the structure of DNA, including the components of nucleotides. 
