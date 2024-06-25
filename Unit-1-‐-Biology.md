@@ -21,6 +21,24 @@ PowerPoint: https://docs.google.com/presentation/d/14hboGJ947dCFahsBIUpkjKl0rf-B
 * Discuss the factors that contribute to species diversity, and some challenges that a species may face due to low genetic diversity. 
 * Answer questions 1-8, and 12 on page 21. 
 
+Key terms:
+* DNA
+* Nucleotide
+* Nitrogenous Base
+* Proteins
+* Genome
+* Chromatin
+* Chromosome
+* Gene
+* Allele
+* Karyotype
+* Replication
+* Biodiversity
+* * Genetic 
+* * Species
+* * Ecosystem
+* Gene Pool
+* Population
 
 
 ## Topic 1.2 - Heredity
