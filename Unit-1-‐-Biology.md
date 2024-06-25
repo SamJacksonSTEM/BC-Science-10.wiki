@@ -34,7 +34,7 @@ Key terms:
 * Karyotype
 * Replication
 * Biodiversity
- * Genetic 
+* * Genetic 
 * * Species
 * * Ecosystem
 * Gene Pool
