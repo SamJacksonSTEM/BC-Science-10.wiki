@@ -16,9 +16,6 @@ https://docs.google.com/document/d/1xayQeaAkKCYwd6fni7RuMyJqQPwYT71V0rlunOxWiEU/
 
 PowerPoint: https://docs.google.com/presentation/d/14hboGJ947dCFahsBIUpkjKl0rf-BsQL7u2Qnz6vEwmA/edit?usp=sharing
 
-### 1.1 Study Guide
-
-
 
 ## Topic 1.2 - Heredity
 
@@ -27,9 +24,6 @@ PowerPoint: https://docs.google.com/presentation/d/14hboGJ947dCFahsBIUpkjKl0rf-B
 * Both alleles are expressed in codominance.
 * In incomplete dominance, alleles are neither dominant nor recessive.
 * Some inherited traits are due to alleles on the sex chromosomes.
-
-### 1.2 Study Guide
-
 
 
 ## Topic 1.3 - Natural and Artificial Selection
