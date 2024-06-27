@@ -46,7 +46,8 @@ PowerPoint: https://docs.google.com/presentation/d/14hboGJ947dCFahsBIUpkjKl0rf-B
 
 ## Study Guide
 
-### 1.1
+**1.1**
+
 * Describe the structure of DNA, including the components of nucleotides. 
 * Discuss the factors that contribute to species diversity, and some challenges that a species may face due to low genetic diversity. 
 * Answer questions 1-8, and 12 on page 21. 
@@ -70,7 +71,7 @@ Key terms:
 * Gene Pool
 * Population
 
-### 1.2
+**1.2**
 
 * Distinguish between homozygous dominant, homozygous recessive, and heterozygous.
 * Use Punnett Squares to determine possible genotypes and phenotypes of offspring.
@@ -94,7 +95,7 @@ Key terms:
 * Sex-linked trait
 * X-linked trait
 
-### 1.3
+**1.3**
 
 * Describe what natural and artificial selection have in common.
 * Answer questions 1-5 on page 63.
@@ -113,7 +114,7 @@ Key terms:
 * Artificial Selection
 * Monoculture vs Polyculture
 
-### 1.4
+**1.4**
 
 * Discuss environmental concerns associated with the use of pesticide resistant transgenic crops. 
 * Discuss the pros and cons of using genetically modified crops.
