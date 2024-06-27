@@ -57,21 +57,21 @@ Key terms:
 
 Key terms:
 
-Genetics
-Trait
-Gregor Mendel
-Law of Segregation
-Dominant
-Recessive
-Phenotype
-Genotype
-Homozygous
-Heterozygous
-Punnett Square
-Codominance
-Incomplete Dominance
-Sex-linked trait
-X-linked trait
+* Genetics
+* Trait
+* Gregor Mendel
+* Law of Segregation
+* Dominant
+* Recessive
+* Phenotype
+* Genotype
+* Homozygous
+* Heterozygous
+* Punnett Square
+* Codominance
+* Incomplete Dominance
+* Sex-linked trait
+* X-linked trait
 
 
 ## Topic 1.3 - Natural and Artificial Selection
