@@ -115,13 +115,13 @@ Key terms:
 
 Key terms:
 
-Biotechnology
-Cloning
-Gene Cloning
-Recombinant DNA
-Transgenic Organisms
-Genetically Modified Organism
-Artificial Insemination
-In vitro fertilization (IVF)
-Gene Therapy
-Invasive Species
+* Biotechnology
+* Cloning
+* Gene Cloning
+* Recombinant DNA
+* Transgenic Organisms
+* Genetically Modified Organism
+* Artificial Insemination
+* In vitro fertilization (IVF)
+* Gene Therapy
+* Invasive Species
