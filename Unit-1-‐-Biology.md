@@ -17,6 +17,42 @@ https://docs.google.com/document/d/1xayQeaAkKCYwd6fni7RuMyJqQPwYT71V0rlunOxWiEU/
 PowerPoint: https://docs.google.com/presentation/d/14hboGJ947dCFahsBIUpkjKl0rf-BsQL7u2Qnz6vEwmA/edit?usp=sharing
 
 ### 1.1 Study Guide
+
+
+
+## Topic 1.2 - Heredity
+
+* Genes pass on inherited traits from parents to offspring.
+* Punnett squares show the probability of offspring inheriting specific traits.
+* Both alleles are expressed in codominance.
+* In incomplete dominance, alleles are neither dominant nor recessive.
+* Some inherited traits are due to alleles on the sex chromosomes.
+
+### 1.2 Study Guide
+
+
+
+## Topic 1.3 - Natural and Artificial Selection
+
+* DNA mutations produce genetic diversity within a population.
+* Natural selection favours traits that make an organism better suited to its environment.
+* Natural selection can lead to the formation of new species.
+* Environmental factors can cause mutations.
+* Humans select desired characteristics in organisms to be passed on to the next generation. 
+
+
+
+## Topic 1.4 - Genetic Engineering
+
+* DNA of a living cell can be copied, modified, and inserted into another organism.
+* DNA technology has many uses.
+* The use of biotechnology has some risks and raises some ethical issues.
+
+
+
+## Study Guide
+
+### 1.1
 * Describe the structure of DNA, including the components of nucleotides. 
 * Discuss the factors that contribute to species diversity, and some challenges that a species may face due to low genetic diversity. 
 * Answer questions 1-8, and 12 on page 21. 
@@ -40,16 +76,7 @@ Key terms:
 * Gene Pool
 * Population
 
-
-## Topic 1.2 - Heredity
-
-* Genes pass on inherited traits from parents to offspring.
-* Punnett squares show the probability of offspring inheriting specific traits.
-* Both alleles are expressed in codominance.
-* In incomplete dominance, alleles are neither dominant nor recessive.
-* Some inherited traits are due to alleles on the sex chromosomes.
-
-### 1.2 Study Guide
+### 1.2
 
 * Distinguish between homozygous dominant, homozygous recessive, and heterozygous.
 * Use Punnett Squares to determine possible genotypes and phenotypes of offspring.
@@ -73,16 +100,7 @@ Key terms:
 * Sex-linked trait
 * X-linked trait
 
-
-## Topic 1.3 - Natural and Artificial Selection
-
-* DNA mutations produce genetic diversity within a population.
-* Natural selection favours traits that make an organism better suited to its environment.
-* Natural selection can lead to the formation of new species.
-* Environmental factors can cause mutations.
-* Humans select desired characteristics in organisms to be passed on to the next generation. 
-
-### 1.3 Study Guide
+### 1.3
 
 * Describe what natural and artificial selection have in common.
 * Answer questions 1-5 on page 63.
@@ -101,13 +119,7 @@ Key terms:
 * Artificial Selection
 * Monoculture vs Polyculture
 
-## Topic 1.4 - Genetic Engineering
-
-* DNA of a living cell can be copied, modified, and inserted into another organism.
-* DNA technology has many uses.
-* The use of biotechnology has some risks and raises some ethical issues.
-
-### 1.4 Study Guide
+### 1.4
 
 * Discuss environmental concerns associated with the use of pesticide resistant transgenic crops. 
 * Discuss the pros and cons of using genetically modified crops.
