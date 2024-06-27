@@ -43,6 +43,66 @@ Key terms:
 
 ## Topic 1.2 - Heredity
 
+* Genes pass on inherited traits from parents to offspring.
+* Punnett squares show the probability of offspring inheriting specific traits.
+* Both alleles are expressed in codominance.
+* In incomplete dominance, alleles are neither dominant nor recessive.
+* Some inherited traits are due to alleles on the sex chromosomes.
+
+### 1.2 Study Guide
+
+* Distinguish between homozygous dominant, homozygous recessive, and heterozygous.
+* Use Punnett Squares to determine possible genotypes and phenotypes of offspring.
+* Answer questions 1-6, 10 on page 39.
+
+Key terms:
+
+Genetics
+Trait
+Gregor Mendel
+Law of Segregation
+Dominant
+Recessive
+Phenotype
+Genotype
+Homozygous
+Heterozygous
+Punnett Square
+Codominance
+Incomplete Dominance
+Sex-linked trait
+X-linked trait
+
+
 ## Topic 1.3 - Natural and Artificial Selection
 
+* DNA mutations produce genetic diversity within a population.
+* Natural selection favours traits that make an organism better suited to its environment.
+* Natural selection can lead to the formation of new species.
+* Environmental factors can cause mutations.
+* Humans select desired characteristics in organisms to be passed on to the next generation. 
+
+### 1.3 Study Guide
+
+* Describe what natural and artificial selection have in common.
+* Answer questions 1-5 on page 63.
+
+Key terms:
+
+
+
 ## Topic 1.4 - Genetic Engineering
+
+* DNA of a living cell can be copied, modified, and inserted into another organism.
+* DNA technology has many uses.
+* The use of biotechnology has some risks and raises some ethical issues.
+
+### 1.4 Study Guide
+
+* Discuss environmental concerns associated with the use of pesticide resistant transgenic crops. 
+* Discuss the pros and cons of using genetically modified crops.
+* Answer questions 3, 6, 7, 8 on page 85.
+
+Key terms:
+
+*
