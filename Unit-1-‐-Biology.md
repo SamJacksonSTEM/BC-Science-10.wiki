@@ -25,6 +25,7 @@ PowerPoint: https://docs.google.com/presentation/d/14hboGJ947dCFahsBIUpkjKl0rf-B
 * In incomplete dominance, alleles are neither dominant nor recessive.
 * Some inherited traits are due to alleles on the sex chromosomes.
 
+PowerPoint: https://docs.google.com/presentation/d/1JsLWnPGVRmRh9a174OepLcCtrc0dc5yHOTzs090N86o/edit?usp=sharing
 
 ## Topic 1.3 - Natural and Artificial Selection
 
