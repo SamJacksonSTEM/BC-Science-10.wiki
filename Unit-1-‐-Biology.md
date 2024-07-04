@@ -35,6 +35,7 @@ PowerPoint: https://docs.google.com/presentation/d/1JsLWnPGVRmRh9a174OepLcCtrc0d
 * Environmental factors can cause mutations.
 * Humans select desired characteristics in organisms to be passed on to the next generation. 
 
+PowerPoint: https://docs.google.com/presentation/d/1RjG-HUasmVOD2ayoBRoJWrhDTv7A49moMl0MQCqSgfE/edit?usp=sharing
 
 
 ## Topic 1.4 - Genetic Engineering
@@ -43,7 +44,7 @@ PowerPoint: https://docs.google.com/presentation/d/1JsLWnPGVRmRh9a174OepLcCtrc0d
 * DNA technology has many uses.
 * The use of biotechnology has some risks and raises some ethical issues.
 
-
+PowerPoint: https://docs.google.com/presentation/d/14GmnREbwNwHPUYN9NPMB_9g1niCQUQ9oazgQp2fvrLE/edit?usp=sharing
 
 ## Study Guide
 
